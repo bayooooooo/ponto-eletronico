@@ -1,0 +1,21 @@
+/* Estilos próprios do projeto */
+html{scroll-behavior:smooth}
+.campo{width:100%;border:1px solid rgba(0,0,0,.7);border-radius:.75rem;background:#fff;padding:.875rem 1rem;font-size:1rem;line-height:1.5rem;color:#000}
+.campo::placeholder{font-style:italic;color:rgba(0,0,0,.45)}
+.campo:focus{border-color:#15803d;outline:none;box-shadow:0 0 0 2px rgba(34,197,94,.6)}
+.rotulo{display:block;margin-bottom:.5rem;font-family:"Jeju Gothic",system-ui,sans-serif;font-size:1.25rem;line-height:1.75rem;color:#000}
+.btn-verde{display:inline-flex;align-items:center;justify-content:center;gap:.75rem;border-radius:.75rem;background:#22c55e;padding:.875rem 1.5rem;font-size:1.25rem;line-height:1.75rem;font-weight:700;font-style:italic;color:#fff;transition:background-color .15s,transform .15s}
+.btn-verde:hover{background:#15803d}
+.btn-verde:focus-visible{outline:4px solid rgba(34,197,94,.5);outline-offset:2px}
+.btn-verde:active{transform:scale(.98)}
+.btn-verde:disabled{opacity:.6}
+.cartao{border:1px solid rgba(0,0,0,.6);border-radius:.75rem;background:#fff}
+.link-verde{font-weight:700;font-style:italic;color:#15803d;text-underline-offset:4px}
+.link-verde:hover,.link-verde:focus-visible{text-decoration:underline}
+.erro-msg{margin-top:.375rem;font-size:.875rem;line-height:1.25rem;font-weight:700;color:#b91c1c}
+@keyframes varredura{0%{transform:translateY(-100%)}100%{transform:translateY(100%)}}
+.scan::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,transparent,rgba(34,197,94,.45),transparent);animation:varredura 1s ease-in-out infinite;pointer-events:none}
+@keyframes destaque{0%{background-color:rgba(34,197,94,.45)}100%{background-color:transparent}}
+.linha-nova{animation:destaque 2s ease-out}
+.barra{transition:height .9s cubic-bezier(.2,.8,.2,1)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

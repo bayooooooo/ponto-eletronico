@@ -1,0 +1,10 @@
+/* Fontes NÃO web safe, hospedadas dentro do projeto (caminhos relativos) */
+@font-face{font-family:"Inclusive Sans";font-weight:400;font-style:normal;font-display:swap;src:url("../fonts/inclusive-sans-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Inclusive Sans";font-weight:400;font-style:italic;font-display:swap;src:url("../fonts/inclusive-sans-latin-400-italic.woff2") format("woff2")}
+@font-face{font-family:"Inclusive Sans";font-weight:700;font-style:normal;font-display:swap;src:url("../fonts/inclusive-sans-latin-700-normal.woff2") format("woff2")}
+@font-face{font-family:"Inclusive Sans";font-weight:700;font-style:italic;font-display:swap;src:url("../fonts/inclusive-sans-latin-700-italic.woff2") format("woff2")}
+@font-face{font-family:"Iosevka Charon";font-weight:400;font-style:normal;font-display:swap;src:url("../fonts/iosevka-charon-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Iosevka Charon";font-weight:400;font-style:italic;font-display:swap;src:url("../fonts/iosevka-charon-latin-400-italic.woff2") format("woff2")}
+@font-face{font-family:"Iosevka Charon";font-weight:700;font-style:normal;font-display:swap;src:url("../fonts/iosevka-charon-latin-700-normal.woff2") format("woff2")}
+@font-face{font-family:"Iosevka Charon";font-weight:700;font-style:italic;font-display:swap;src:url("../fonts/iosevka-charon-latin-700-italic.woff2") format("woff2")}
+@font-face{font-family:"Jeju Gothic";font-weight:400;font-style:normal;font-display:swap;src:url("../fonts/jeju-gothic-latin-400.woff2") format("woff2")}
